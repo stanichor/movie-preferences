@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+work/
+data/*
+!data/README.md
+!data/sha256.json
+*.csv
+*.tsv
+*.zip
+*.f32
+*.npz

@@ -1,0 +1,7 @@
+{
+  "jsons/movie-dimensions.json": "e0ed254f13fa4ca9db544595fcd216cfc35d8ed2de25d8271fbdb67c9a89eea0",
+  "jsons/movie-preference-prior.json": "75e431379862665154420b02a6f9f8207a58937ad9ecbad2b8fadf0c98c7773e",
+  "jsons/movie-preference-factors.json": "065a0cee42507de818851bb6b8f170b8310d760bf6815586eeeaed722f193b40",
+  "jsons/movie-preference-upload.json": "d90b29fb7fb08fd882629efc787d2b559b0893c11f4af94a4b718bc475d0dc5c",
+  "data/movie-preference-embeddings.f32": "1046bbcb594f6217ecd322481182079392606256878be85f0df486b3c124acea"
+}

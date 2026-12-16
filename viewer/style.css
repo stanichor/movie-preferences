@@ -1,0 +1,8 @@
+body { margin: 2rem auto; max-width: 58rem; padding: 0 1rem; font: 16px/1.5 system-ui,sans-serif; color:#192d44; background:#edf2f7; }
+[hidden] { display:none!important }
+main>section { margin: 2rem 0; background:white; padding:1rem; border-radius:.5rem }
+button, select, input { font:inherit; max-width:100% }
+button { cursor:pointer }
+a { color:#164d81 }
+svg { max-width:100% }
+* { box-sizing:border-box }
